@@ -378,7 +378,9 @@ server to server 참고
 ## 기타 API
 
 ### 쿠폰
+
 >쿠폰을 입력 받는 UI는 개발사에서 구현해주세요.
+
 #### 쿠폰 사용
 ```
 // key       : 발급받은 쿠폰 키
@@ -397,7 +399,9 @@ GamePubSDK.Ins.CouponUse(key, serverId, playerId, etc, result =>
     });
 });
 ```
+
 #### 아이템 지급
+
 server to server 참고
 
 ### 사용자 정보 설정
@@ -430,7 +434,9 @@ GamePubSDK.Ins.UserInfoUpdate(
     });
 ```
 ### 공지사항
+
 >공지사항 UI는 개발사에서 구현해주세요.
+
 ```
 GamePubSDK.Ins.OpenNotice(result =>
 {
@@ -449,7 +455,9 @@ GamePubSDK.Ins.OpenNotice(result =>
         });
 });
 ```
+
 PubNoticeData 정의
+
 ```
 public class PubNoticeData
 {    
@@ -463,8 +471,11 @@ public class PubNoticeData
     public string RegDate { get { return regDate; } }
 }
 ```
+
 ### 고객지원
+
 게임펍 어드민에 설정된 고객센터 URL 로 이동됩니다.
+
 ```
 GamePubSDK.Ins.OpenHelpURL(result =>
 {
@@ -479,14 +490,19 @@ GamePubSDK.Ins.OpenHelpURL(result =>
 ```
 
 ### 약관동의
+
 UI 제공 준비중
+
 ```
 code sample
 ```
 
 ### 이용약관
+
 이용약관 UI를 호출합니다.
+
 >대시보드 - 약관 - 이용약관 설정 항목를 설정해주세요.
+
 ```
 GamePubSDK.Ins.OpenPolicyLink(PubPolicyType.SERVICE);
 ```
