@@ -508,15 +508,21 @@ GamePubSDK.Ins.OpenPolicyLink(PubPolicyType.SERVICE);
 ```
 
 ### 개인정보취급방침
+
 개인정보 취급방침 UI를 호출합니다.
+
 >대시보드 - 약관 - 개인정보처리방침 설정 항목를 설정해주세요.
+
 ```
 GamePubSDK.Ins.OpenPolicyLink(PubPolicyType.PRIVACY);
 ```
 
 ### 환불규정
+
 환불규정 UI를 호출합니다.
+
 >대시보드 - 약관 - 환불정책 설정 항목를 설정해주세요.
+
 ```
 GamePubSDK.Ins.OpenPolicyLink(PubPolicyType.REFUND);
 ```
